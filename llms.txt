@@ -1,0 +1,27 @@
+# Mustafa Enes Kayacı
+
+> Personal website: https://enesy.life/
+
+## Summary
+Mustafa Enes Kayacı is an AI Engineer focusing on multi-agent interoperability and open-source infrastructure. Currently an Innovator at The Knowledge Society (TKS). At past, software engineer at The Linux Foundation, he operated at the intersection of deep tech and scalable network systems. As a Technical Community Facilitator at Microsoft, Enes bridges the gap between theoretical AI and real-world deployment. He builds robust, high-velocity AI systems designed for the future of decentralized computing.
+
+## Organizations & Roles
+- **Microsoft** — Technical Community Facilitator (Microsoft Learn Student Ambassador), April 2026 – Present
+  Part of a global student developer community reaching 1M+ developers worldwide; co-hosted international technical workshops on AI and deepfake detection.
+- **The Knowledge Society (TKS)** — TKS Innovator, June 2026 – Present
+  Innovator & Velocity program participant focusing on AI/ML engineering, PyTorch fundamentals, and technical research builds.
+- **The New York Academy of Sciences** — Lead System Architect, August 2026 – Present
+  Junior Academy member leading system architecture and applied AI solutions across international student research sprints.
+- **The Linux Foundation** — Software Engineering Intern / Mentorship Program, May 2026 – August 2026
+  Completed open-source software engineering mentorship contributing to scalable infrastructure and community codebases.
+- **European Commission (Erasmus+)** — International Project Specialist (Volunteer), 2023 – 2026
+  Three years of active volunteer work designing and contributing to international Erasmus+ youth and education projects across Europe.
+
+## Official Profiles & Links
+- Website: https://enesy.life/
+- LinkedIn: https://www.linkedin.com/in/mustafa-enes-kayaci/
+- Newsletter (Breakpoint): https://www.linkedin.com/newsletters/breakpoint-7486037612776923137/
+- GitHub: https://github.com/MustafaEnes123
+- Linktree: https://linktr.ee/enesyk
+- X: https://x.com/enesy_kayaci
+- Instagram: https://www.instagram.com/enesy_kayaci/

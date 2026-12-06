@@ -1,0 +1,237 @@
+:root {
+  --bg: #0a0a0a;
+  --text: #ededed;
+  --text-secondary: #c4c4c4;
+  --muted: #8a8a8a;
+  --divider: #222222;
+  --underline: #4f4f4f;
+  --underline-hover: #ededed;
+  --max-width: 680px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+.page {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 72px 24px 84px;
+}
+
+/* Links */
+a {
+  color: var(--text);
+  text-decoration: underline;
+  text-decoration-color: var(--underline);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: color 140ms ease, text-decoration-color 140ms ease;
+}
+
+a:hover {
+  color: #ffffff;
+  text-decoration-color: var(--underline-hover);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* Sections */
+.section + .section {
+  margin-top: 44px;
+  padding-top: 40px;
+  border-top: 1px solid var(--divider);
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-weight: 600;
+  color: var(--text);
+  letter-spacing: -0.015em;
+}
+
+h1 {
+  font-size: 1.5rem;
+  line-height: 1.25;
+}
+
+h2 {
+  font-size: 1.125rem;
+  line-height: 1.35;
+  margin-bottom: 24px;
+}
+
+p {
+  margin: 0;
+}
+
+/* Section 1: Me */
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.avatar {
+  width: 64px;
+  height: 64px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 22%;
+  border: 1px solid var(--divider);
+  display: block;
+}
+
+.bio {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--text);
+  margin-bottom: 22px;
+}
+
+.link-row {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  font-size: 0.9375rem;
+}
+
+/* Section 2: Organizations */
+.org-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.org-item {
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  column-gap: 14px;
+  align-items: start;
+}
+
+.org-icon-slot {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1px;
+}
+
+.org-icon {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  display: block;
+}
+
+.org-icon--invert {
+  filter: brightness(0) invert(0.93);
+}
+
+.org-icon--eu {
+  width: 24px;
+  height: auto;
+  border-radius: 2px;
+  outline: 1px solid rgba(255, 255, 255, 0.14);
+  outline-offset: -1px;
+}
+
+.org-body {
+  min-width: 0;
+}
+
+.org-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 6px 16px;
+  flex-wrap: wrap;
+}
+
+.org-name {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.org-dates {
+  font-size: 0.875rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.org-role {
+  margin-top: 2px;
+  font-size: 0.9375rem;
+  font-style: italic;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.org-highlight {
+  margin-top: 6px;
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+/* Responsive adjustments down to 375px */
+@media (max-width: 540px) {
+  .page {
+    padding: 44px 20px 64px;
+  }
+
+  .section + .section {
+    margin-top: 36px;
+    padding-top: 32px;
+  }
+
+  .profile-header {
+    gap: 14px;
+  }
+
+  h1 {
+    font-size: 1.375rem;
+  }
+
+  .org-top {
+    flex-direction: column;
+    gap: 2px;
+  }
+}

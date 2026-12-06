@@ -1,10 +1,9 @@
-<div align="center">
-  <img src="image.jpg" alt="Mustafa Enes Kayacı - Banner" width="100%" style="border-radius: 15px; margin-bottom: 25px;" />
+# enesy.life
 
-  # Hi, I'm Mustafa Enes Kayacı! 👋
-  **AI Researcher | AI Engineering | Cloud Technology**
+Personal website of Mustafa Enes Kayacı, built with dependency-free HTML and CSS and hosted on GitHub Pages.
 
-  [![Website](https://img.shields.io/badge/Website-enesy.life-black?style=flat&logo=google-chrome)](https://enesy.life)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/mustafa-enes-kayaci/)
-  [![Linktree](https://img.shields.io/badge/Linktree-Links-1de9b6?style=flat&logo=linktree)](https://linktr.ee/enesyk)
-</div>
+- Website: https://enesy.life
+- LinkedIn: https://www.linkedin.com/in/mustafa-enes-kayaci/
+- GitHub: https://github.com/MustafaEnes123
+- Linktree: https://linktr.ee/enesyk
+- Newsletter (Breakpoint): https://www.linkedin.com/newsletters/breakpoint-7486037612776923137/
