@@ -59,6 +59,12 @@ a:focus-visible {
   border-radius: 2px;
 }
 
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.875em;
+  color: var(--text-secondary);
+}
+
 /* Sections */
 .section + .section {
   margin-top: 44px;
@@ -83,7 +89,7 @@ h1 {
 h2 {
   font-size: 1.125rem;
   line-height: 1.35;
-  margin-bottom: 24px;
+  margin-bottom: 28px;
 }
 
 p {
@@ -126,14 +132,14 @@ p {
   font-size: 0.9375rem;
 }
 
-/* Section 2: Organizations */
+/* Section 2: Experience & Selected Work */
 .org-list {
   list-style: none;
   margin: 0;
   padding: 0;
   display: flex;
   flex-direction: column;
-  gap: 28px;
+  gap: 36px;
 }
 
 .org-item {
@@ -205,10 +211,62 @@ p {
 }
 
 .org-highlight {
-  margin-top: 6px;
+  margin-top: 8px;
   font-size: 0.9375rem;
   line-height: 1.65;
   color: var(--muted);
+}
+
+.work-links {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  font-size: 0.875rem;
+}
+
+.work-links a {
+  color: var(--text-secondary);
+  text-decoration-color: var(--underline);
+}
+
+.work-links a:hover {
+  color: var(--text);
+  text-decoration-color: var(--underline-hover);
+}
+
+/* LinkedIn-style compact media gallery for project images */
+.work-media {
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.work-thumb {
+  display: block;
+  width: 144px;
+  height: 90px;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid var(--divider);
+  background-color: #111111;
+  text-decoration: none;
+  transition: border-color 140ms ease, opacity 140ms ease;
+}
+
+.work-thumb:hover {
+  border-color: #555555;
+  opacity: 0.92;
+}
+
+.work-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 /* Responsive adjustments down to 375px */
@@ -230,8 +288,17 @@ p {
     font-size: 1.375rem;
   }
 
+  .org-list {
+    gap: 32px;
+  }
+
   .org-top {
     flex-direction: column;
     gap: 2px;
+  }
+
+  .work-thumb {
+    width: calc(50% - 5px);
+    height: 84px;
   }
 }
